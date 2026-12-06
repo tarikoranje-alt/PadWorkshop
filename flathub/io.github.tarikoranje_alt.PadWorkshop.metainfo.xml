@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.tarikoranje_alt.PadWorkshop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Pad Workshop</name>
+  <summary>Make and play light-and-sound songs for Launchpad</summary>
+  <summary xml:lang="tr">Launchpad için ışıklı, sesli şarkılar yap ve çal</summary>
+  <summary xml:lang="de">Licht- und Sound-Songs für das Launchpad bauen und spielen</summary>
+  <summary xml:lang="es">Crea y toca canciones de luz y sonido para Launchpad</summary>
+  <summary xml:lang="fr">Crée et joue des morceaux son et lumière pour Launchpad</summary>
+  <summary xml:lang="pt">Crie e toque músicas de luz e som para Launchpad</summary>
+  <developer id="io.github.tarikoranje_alt">
+    <name>tarikoranje-alt</name>
+  </developer>
+  <description>
+    <p>
+      Pad Workshop turns a Novation Launchpad into a song you can play with your fingers:
+      every key plays a sound and lights up with its own animation. No Launchpad? You can
+      play everything on screen with the mouse.
+    </p>
+    <p>What you can do:</p>
+    <ul>
+      <li>Play ready-made Launchpad packs (UniPack .zip) freely, as autoplay, or step by step</li>
+      <li>Make your own songs: give each key sounds and draw light animations frame by frame</li>
+      <li>Add instruments laid out like the real thing: piano, drum kit, guitar, kalimba, chords and more</li>
+      <li>Cut a song file into pieces on the beat and spread it over the keys automatically</li>
+      <li>Use bars as faders for effects or for the volume of a loop</li>
+      <li>Start right away with 100+ built-in sounds and seamless loops</li>
+      <li>Record what you play and export projects as UniPack zips</li>
+    </ul>
+    <p>Works with Launchpad X, Mini MK3, Pro MK3 and MK2. Available in English, Turkish, German, Spanish, French and Portuguese.</p>
+    <p>Launchpad is a trademark of Focusrite Audio Engineering Ltd. This app is not affiliated with Novation or Focusrite.</p>
+  </description>
+  <launchable type="desktop-id">io.github.tarikoranje_alt.PadWorkshop.desktop</launchable>
+  <url type="homepage">https://github.com/tarikoranje-alt/PadWorkshop</url>
+  <url type="bugtracker">https://github.com/tarikoranje-alt/PadWorkshop/issues</url>
+  <url type="vcs-browser">https://github.com/tarikoranje-alt/PadWorkshop</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Music</category>
+  </categories>
+  <keywords>
+    <keyword>launchpad</keyword>
+    <keyword>atolyesi</keyword>
+    <keyword>workshop</keyword>
+    <keyword>midi</keyword>
+    <keyword>unipack</keyword>
+    <keyword>sampler</keyword>
+    <keyword>beat</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/tarikoranje-alt/PadWorkshop/v1.0.0/flathub/screenshots/1.png</image>
+      <caption>Playing a song with autoplay</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/tarikoranje-alt/PadWorkshop/v1.0.0/flathub/screenshots/2.png</image>
+      <caption>Making your own song</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/tarikoranje-alt/PadWorkshop/v1.0.0/flathub/screenshots/3.png</image>
+      <caption>Adding a ready-made instrument</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/tarikoranje-alt/PadWorkshop/v1.0.0/flathub/screenshots/4.png</image>
+      <caption>Drawing a light animation</caption>
+    </screenshot>
+  </screenshots>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-06">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,4 @@
+build/
+flathub/*.yerel.yml
+flathub/io.github.ornek.*
+.flatpak-builder/

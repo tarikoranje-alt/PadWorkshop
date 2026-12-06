@@ -1,0 +1,601 @@
+# Pad Workshop çevirisi: de. Biçim: türkçe<TAB>çeviri
+Yeniden başlatılamadı. Uygulamayı kapatıp kendin aç.	Neustart fehlgeschlagen. Schließe die App und öffne sie selbst wieder.
+Şarkı açılamadı	Song konnte nicht geöffnet werden
+Açılamadı: %s	Konnte nicht geöffnet werden: %s
+Ses çıkışı açılamadı: %s	Audioausgabe konnte nicht geöffnet werden: %s
+Bar ekle	Leiste hinzufügen
+Barı düzenle	Leiste bearbeiten
+Satır %d, Sütun %d tuşundan başlayan bar	Leiste ab Reihe %d, Spalte %d
+Hangi yöne uzansın?	In welche Richtung?
+Sola	Links
+Sağa	Rechts
+Yukarı	Hoch
+Aşağı	Runter
+%d tuş	%d Tasten
+Ne kadar uzasın?	Wie lang?
+Bu bar neyi kontrol etsin?	Was soll diese Leiste steuern?
+YENİ	NEU
+Döngü seçilmedi	Kein Loop gewählt
+Döngü: %s	Loop: %s
+Ses eklenemedi	Sound konnte nicht hinzugefügt werden
+Hazır döngülerden	Aus fertigen Loops
+Ritim döngüleri	Beat-Loops
+Bilgisayardan	Vom Computer
+Döngü dosyası seç (wav, mp3, ogg)	Loop-Datei wählen (wav, mp3, ogg)
+Projedekilerden	Aus dem Projekt
+Dinle	Anhören
+Barın rengi	Farbe der Leiste
+<html>Çalarken: barın başına basınca döngü kısık başlar, sonuna doğru bastıkça sesi artar.<br>Sadece bu döngünün sesi değişir. Başındaki tuşa tekrar basınca döngü durur.</html>	<html>Beim Spielen: Drückst du den Anfang der Leiste, startet der Loop leise; je weiter du drückst, desto lauter.<br>Nur die Lautstärke dieses Loops ändert sich. Drück die erste Taste nochmal, um den Loop zu stoppen.</html>
+<html>Çalarken: barın başına basarsan efekt hafif, sonuna basarsan en güçlü olur.<br>Başındaki tuşa tekrar basınca efekt kapanır.</html>	<html>Beim Spielen: Am Anfang der Leiste ist der Effekt schwach, am Ende am stärksten.<br>Drück die erste Taste nochmal, um den Effekt auszuschalten.</html>
+Vazgeç	Abbrechen
+Barı ekle	Leiste hinzufügen
+Kaydet	Speichern
+Önce bir döngü seç: Hazır döngülerden, Bilgisayardan ya da Projedekilerden.	Wähle zuerst einen Loop: aus fertigen Loops, vom Computer oder aus dem Projekt.
+Döngü	Loop
+Bu bar başka bir barın üstüne geliyor. Yönünü ya da uzunluğunu değiştir.	Diese Leiste überlappt eine andere. Ändere Richtung oder Länge.
+Çakışma	Überlappung
+%d tuşta ses var. Bar olan tuşlar ses çalmaz, efekt ayarlar. Devam edilsin mi?	%d Tasten haben Sounds. Tasten unter einer Leiste spielen keinen Sound, sie steuern den Effekt. Weiter?
+Dikkat	Achtung
+%s barı eklendi. Dene modunda ya da Launchpad'de basıp dinle.	Leiste %s hinzugefügt. Drück sie im Testmodus oder auf deinem Launchpad, um sie zu hören.
+Düzenle	Bearbeiten
+Dene	Testen
+Şarkı yapma ekranı	Song-Werkstatt
+Tuşa tıklayınca ses/animasyon/bar menüsü açılır	Klick auf eine Taste öffnet das Sound-/Animations-/Leisten-Menü
+Tuşa tıklayınca çalar (Launchpad'de her zaman çalar)	Klick auf eine Taste spielt sie (dein Launchpad spielt immer)
+Proje	Projekt
+Çal	Spielen
+Bir tuşa tıkla: ses/animasyon, bar ya da enstrüman ekle · Yan tuşlara tıklayıp renk ver · Launchpad'inde bastığın tuş çalar	Klick auf eine Taste: Sound/Animation, Leiste oder Instrument hinzufügen · Seitentasten anklicken zum Färben · Tasten, die du auf dem Launchpad drückst, spielen
+Satır %d, Sütun %d · Zincir %d	Reihe %d, Spalte %d · Kette %d
+ses yok	kein Sound
+%d ses	%d Sounds
+animasyon yok	keine Animation
+%d animasyon	%d Animationen
+%s barının parçası	Teil der Leiste %s
+Döngü (%s)	Loop (%s)
+Logo	Logo
+Üst tuş %d	Obere Taste %d
+Sağ tuş %d (zincir %d)	Rechte Taste %d (Kette %d)
+Alt tuş %d	Untere Taste %d
+Sol tuş %d	Linke Taste %d
+Zincir ekle	Kette hinzufügen
+Zincir %1$d eklendi. Launchpad'de sağdaki %1$d. tuş bu zinciri açar.	Kette %1$d hinzugefügt. Die %1$d. Taste rechts auf deinem Launchpad öffnet diese Kette.
+Satır %d · Sütun %d	Reihe %d · Spalte %d
+Ses ve animasyon…	Sound und Animation…
+Bar ekle…	Leiste hinzufügen…
+Şarkıdan parça…	Stück aus dem Song…
+Şarkı ekle, parça parça ver…	Song hinzufügen, Stück für Stück verteilen…
+Bir şarkının sıradaki parçasını bu tuşa ver; sonraki tuş kaldığı yerden devam eder	Gib das nächste Stück eines Songs auf diese Taste; die nächste Taste macht dort weiter
+Enstrüman ekle…	Instrument hinzufügen…
+Hazır piyano, davul seti, gitar… Tuşları enstrümana benzer dizilir	Fertiges Klavier, Schlagzeug, Gitarre… Die Tasten werden wie das Instrument angeordnet
+%s: düzenle / taşı / boyutla…	%s: bearbeiten / verschieben / Größe…
+%s: kaldır	%s: entfernen
+%s kaldırıldı	%s entfernt
+Barı düzenle (%s)…	Leiste bearbeiten (%s)…
+Barı sil	Leiste löschen
+Dene (çal)	Testen (spielen)
+Kopyala	Kopieren
+Kopyalandı. Başka bir tuşa tıklayıp Yapıştır de.	Kopiert. Klick auf eine andere Taste und wähle Einfügen.
+Yapıştır	Einfügen
+Tuşu temizle	Taste leeren
+Zincir %d'e geç	Zu Kette %d wechseln
+Zincir %d ekle	Kette %d hinzufügen
+Rengini seç…	Farbe wählen…
+%s rengi	Farbe von %s
+Tüm üst tuşlara aynı rengi ver…	Allen oberen Tasten dieselbe Farbe geben…
+Tüm sağ tuşlara aynı rengi ver…	Allen rechten Tasten dieselbe Farbe geben…
+Renk	Farbe
+Rengi kaldır	Farbe entfernen
+Adı ve yapımcı…	Name und Produzent…
+Şarkının adı	Name des Songs
+Yapımcı	Produzent
+Proje bilgisi	Projektinfo
+ZIP olarak dışa aktar…	Als ZIP exportieren…
+Klasörünü aç	Ordner öffnen
+Şarkı dosyası ekle…	Song-Datei hinzufügen…
+Şarkı dosyasını değiştir… (%s)	Song-Datei ändern… (%s)
+Şarkı değişince "kaldığı yer" baştan başlar. Tuşlara verdiğin parçalar silinmez. Devam?	Wenn sich der Song ändert, beginnt „wo es aufgehört hat“ wieder von vorne. Stücke auf den Tasten bleiben. Weiter?
+Şarkı	Song
+Şarkıyı tuşlara otomatik dağıt…	Song automatisch auf die Tasten verteilen…
+Projeyi sil…	Projekt löschen…
+Zincir %d'i sil	Kette %d löschen
+Zincir %d ve içindeki tüm ses/animasyonlar silinsin mi?	Kette %d mit allen Sounds/Animationen löschen?
+Zinciri sil	Kette löschen
+Kaydedilemedi	Speichern fehlgeschlagen
+Önceki kareyi soluk göster	Vorheriges Bild blass zeigen
+Sonda ışıkları söndür	Am Ende Lichter ausschalten
+Kalem	Stift
+Silgi	Radierer
+Kova	Eimer
+Söndür	Ausschalten
+Işık animasyonu · Satır %d, Sütun %d	Lichtanimation · Reihe %d, Spalte %d
+Araç	Werkzeug
+Bu animasyonda koyduğun ışığı kaldırır (sağ tık da siler)	Entfernt ein Licht, das du in dieser Animation gesetzt hast (Rechtsklick löscht auch)
+Söndür işareti koyar: o anda bu tuşta hangi ışık yanıyorsa (başka tuşun animasyonu bile olsa) söner	Setzt eine Aus-Markierung: welches Licht gerade auf dieser Taste leuchtet (auch aus der Animation einer anderen Taste), geht aus
+Tıkla ya da sürükle: boyar (sağ tık siler)	Klicken oder ziehen: malen (Rechtsklick löscht)
+Tüm 8x8 alanı seçili renge boyar	Malt die ganze 8x8-Fläche in der gewählten Farbe
+Özel renk…	Eigene Farbe…
+Özel renk	Eigene Farbe
+Hazır desen ekle	Fertiges Muster hinzufügen
+Seçili renkle ekle	In dieser Farbe
+Bu tuştan başlayan hazır kareler eklenir; sonra istediğin gibi değiştirebilirsin	Fertige Bilder ab dieser Taste werden hinzugefügt; danach kannst du sie beliebig ändern
+Animasyon bitince yanık kalan tuşlar sönsün	Tasten, die am Ende der Animation noch leuchten, gehen aus
+Oynat	Abspielen
+Yeni kare	Neues Bild
+Bu karenin kopyasını sonrasına ekler	Fügt danach eine Kopie dieses Bildes ein
+Boş kare	Leeres Bild
+Sil	Löschen
+Kareyi sola taşı	Bild nach links
+Kareyi sağa taşı	Bild nach rechts
+Temizle	Leeren
+Geri al	Rückgängig
+Hepsine	Alle
+Bu süreyi bütün karelere uygula	Diese Dauer auf alle Bilder anwenden
+Süre	Dauer
+Tıkla/sürükle: boya · Sağ tık: sil · Söndür: o tuştaki ışığı kapatan işaret · Launchpad'de bastığın tuş da boyanır · ← → kareler arası · Boşluk: oynat · Ctrl/Cmd+Z: geri al	Klicken/ziehen: malen · Rechtsklick: löschen · Ausschalten: Markierung, die das Licht dieser Taste ausmacht · Tasten, die du auf dem Launchpad drückst, werden auch gemalt · ← → zwischen Bildern · Leertaste: abspielen · Strg/Cmd+Z: rückgängig
+renk yok	keine Farbe
+renk %d	Farbe %d
+Kare %d / %d	Bild %d / %d
+Durdur	Stopp
+Yanıp sön	Blinken
+Halka dalgası	Ringwelle
+Artı dalgası	Pluswelle
+Çapraz dalga	Diagonale Welle
+Satır ve sütun	Reihe und Spalte
+Ekran flaşı	Bildschirmblitz
+Yağmur	Regen
+Gökkuşağı halka	Regenbogenring
+Kıvılcım	Funkeln
+Soldan sağa süpürme	Wischen von links nach rechts
+Ses düzeyi	Lautstärke
+Barı doldurdukça ses yükselir	Je mehr du die Leiste füllst, desto lauter
+Boğukluk	Dumpf
+Ses sanki duvarın arkasından gelir	Klingt wie hinter einer Wand
+İncelik	Dünn
+Kalın sesler kesilir, ses incelir	Tiefe Töne werden abgeschnitten, der Klang wird dünner
+Robotlaşma	Roboter
+Ses metalik robot sesine döner	Wird zu einer metallischen Roboterstimme
+Eski oyun	Altes Spiel
+Ses bozuk 8-bit oyun sesi gibi olur	Klingt wie ein kratziges 8-Bit-Spiel
+Telefon	Telefon
+Ses eski bir telefondan geliyor gibi	Klingt wie aus einem alten Telefon
+Distorsiyon	Verzerrung
+Ses kalınlaşır ve cızırdar	Der Klang wird dick und kratzig
+Titreme	Tremolo
+Ses hızlıca açılıp kısılır	Der Klang wird schnell lauter und leiser
+Uzay	Weltraum
+Ses dalgalanır, uçan daire gibi	Der Klang wabert wie eine fliegende Untertasse
+Eko	Echo
+Ses dağlarda yankılanır gibi tekrar eder	Der Klang wiederholt sich wie ein Echo in den Bergen
+Büyük salon	Großer Saal
+Ses kocaman bir salonda çalınıyor gibi	Klingt wie in einem riesigen Saal
+Hızlan / incel	Schneller / höher
+Sesler hızlanır ve incelir	Sounds werden schneller und höher
+Yavaşla / kalınlaş	Langsamer / tiefer
+Sesler yavaşlar ve kalınlaşır	Sounds werden langsamer und tiefer
+Döngü sesi	Loop-Sound
+Seçtiğin döngü çalar; bar yükseldikçe sadece onun sesi artar	Der gewählte Loop spielt; je höher die Leiste, desto lauter nur dieser Loop
+Launchpad modelini değiştir	Launchpad-Modell ändern
+Ayarlar: tema, ekran boyutu, MIDI aygıtı	Einstellungen: Sprache, Design, Bildschirmgröße, MIDI-Gerät
+Tema	Design
+Tema ve yazı boyutu	Design und Textgröße
+Şarkıların	Deine Songs
+ZIP yükle	ZIP laden
+Yeni proje	Neues Projekt
+Bırakılan dosya okunamadı	Die abgelegte Datei konnte nicht gelesen werden
+● Launchpad bağlı	● Launchpad verbunden
+○ Launchpad bağlı değil	○ Launchpad nicht verbunden
+Takınca kendiliğinden bağlanır. Ekranda fareyle de çalabilirsin.	Verbindet sich von selbst, wenn du es einsteckst. Du kannst auch mit der Maus auf dem Bildschirm spielen.
+<html><div style='text-align:center'><b style='font-size:15pt'>Henüz şarkın yok</b><br><br>Hazır bir Launchpad paketi (.zip) varsa buraya sürükle bırak<br>ya da <b>ZIP yükle</b>'ye bas.<br><br>Kendi şarkını yapmak için <b>Yeni proje</b>.</div></html>	<html><div style='text-align:center'><b style='font-size:15pt'>Noch keine Songs</b><br><br>Wenn du ein fertiges Launchpad-Paket (.zip) hast, zieh es hierher<br>oder drück <b>ZIP laden</b>.<br><br>Für deinen eigenen Song drück <b>Neues Projekt</b>.</div></html>
+Launchpad paketi (.zip) seç	Launchpad-Paket (.zip) wählen
+ZIP yüklenemedi	ZIP konnte nicht geladen werden
+Örn: İlk şarkım	z. B. Mein erster Song
+Seçilmedi (sonra da ekleyebilirsin)	Nicht gewählt (kannst du später hinzufügen)
+Şarkı dosyası seç…	Song-Datei wählen…
+Şarkı dosyası seç (mp3, wav, ogg…)	Song-Datei wählen (mp3, wav, ogg…)
+<html>İsteğe bağlı: bir şarkı eklersen onu parça parça tuşlara verebilirsin<br>(ya da tek tuşla bütün şarkıyı otomatik dağıtabilirsin).</html>	<html>Optional: Wenn du einen Song hinzufügst, kannst du ihn Stück für Stück auf Tasten legen<br>(oder den ganzen Song mit einem Klick verteilen).</html>
+Oluştur	Erstellen
+Proje oluşturulamadı	Projekt konnte nicht erstellt werden
+%d zincir · %d ses · %d ışık	%d Ketten · %d Sounds · %d Lichter
+otomatik çalma	Autoplay
+Diğer: dışa aktar, klasör, ad değiştir, sil	Mehr: exportieren, Ordner, umbenennen, löschen
+Projeyi sil	Projekt löschen
+ZIP olarak dışa aktar	Als ZIP exportieren
+Adını değiştir	Umbenennen
+"%s" silinsin mi?	„%s“ löschen?
+Çöp kutusuna gider, oradan geri alabilirsin.	Es kommt in den Papierkorb, dort kannst du es wiederherstellen.
+Bu geri alınamaz: sesleri, ışıkları ve kayıtları da silinir.	Das kann nicht rückgängig gemacht werden: Sounds, Lichter und Aufnahmen werden auch gelöscht.
+Silinemedi: %s	Konnte nicht gelöscht werden: %s
+"%s" silindi	„%s“ gelöscht
+Yeni ad:	Neuer Name:
+Değiştirilemedi	Konnte nicht geändert werden
+ZIP olarak kaydet	Als ZIP speichern
+Dışa aktarılamadı	Export fehlgeschlagen
+Dolu tuşların üstüne yaz	Tasten mit Sounds überschreiben
+Enstrümanı düzenle	Instrument bearbeiten
+Enstrüman ekle	Instrument hinzufügen
+Enstrümanın üstüne tıkla: dinle · Sürükle: taşı · Boş bir yere tıkla: oraya taşı	Klick auf das Instrument: anhören · Ziehen: verschieben · Klick auf freie Stelle: dorthin verschieben
+Genişlik	Breite
+Yükseklik	Höhe
+Boyut (kaç tuşa kaç tuş)	Größe (Tasten mal Tasten)
+Yer (oklarla ya da sürükleyerek taşı)	Position (mit Pfeilen oder Ziehen verschieben)
+Tuş dizilimi	Tastenanordnung
+Ton ve oktav	Tonart und Oktave
+Oktav	Oktave
+Gam (renkli tuşlar bu gamın notaları)	Tonleiter (farbige Tasten sind Töne dieser Tonleiter)
+Basınca ışık	Licht beim Drücken
+Güncelle	Aktualisieren
+Yerleştir	Platzieren
+Enstrümanı kaldır	Instrument entfernen
+Enstrüman kaldırıldı	Instrument entfernt
+(bu sette %d parça var)	(dieses Set hat %d Teile)
+%d tuş zaten dolu: üstüne yazılacak.	%d Tasten haben schon Sounds: sie werden überschrieben.
+%d tuş zaten dolu: atlanacak.	%d Tasten haben schon Sounds: sie werden übersprungen.
+%d tuş bir barın parçası: atlanacak.	%d Tasten gehören zu einer Leiste: sie werden übersprungen.
+Hepsi boş tuşlara gelecek.	Alles landet auf freien Tasten.
+Sesler hazırlanıyor…	Sounds werden vorbereitet…
+%s yerleştirildi: %d tuş. Dene modunda ya da Launchpad'de çalabilirsin.	%s platziert: %d Tasten. Spiel es im Testmodus oder auf deinem Launchpad.
+Enstrüman yerleştirilemedi	Instrument konnte nicht platziert werden
+Piyano gibi (beyaz + siyah tuşlar)	Wie ein Klavier (weiße + schwarze Tasten)
+Gam ızgarası (her satır 3 nota yukarı)	Tonleiter-Raster (jede Reihe 3 Töne höher)
+Gitar gibi (her satır bir tel, her sütun bir perde)	Wie eine Gitarre (jede Reihe eine Saite, jede Spalte ein Bund)
+Sıralı (soldan sağa, alttan üste)	Der Reihe nach (links nach rechts, unten nach oben)
+Kromatik ızgara (her satır 5 yarım ses yukarı)	Chromatisches Raster (jede Reihe 5 Halbtöne höher)
+Kalimba gibi (pes ses ortada, dışa doğru incelir)	Wie eine Kalimba (tiefe Töne in der Mitte, nach außen höher)
+Akorlar	Akkorde
+Do	C
+Do#	C#
+Re	D
+Re#	D#
+Mi	E
+Fa	F
+Fa#	F#
+Sol	G
+Sol#	G#
+La	A
+La#	A#
+Si	H
+Majör	Dur
+Minör	Moll
+Pentatonik (majör)	Pentatonik (Dur)
+Pentatonik (minör)	Pentatonik (Moll)
+Blues	Blues
+Hicaz	Hicaz
+Dorian	Dorisch
+Kromatik (hepsi)	Chromatisch (alle)
+Işık yok	Kein Licht
+Basılı tuttukça tuş beyaz yansın	Taste leuchtet weiß, solange gedrückt
+Halka dalgası yayılsın	Ringwelle breitet sich aus
+Artı dalgası yayılsın	Pluswelle breitet sich aus
+Tuşlu	Tasten
+Zilli ve tahta (notalı)	Glocken und Holz (gestimmt)
+Telli	Saiten (gezupft)
+Üflemeli ve yaylı	Blas- und Streichinstrumente
+Synth	Synth
+Davul ve perküsyon	Schlagzeug und Percussion
+Piyano	Klavier
+Elektrik piyano	E-Piano
+Org	Orgel
+Akordeon	Akkordeon
+Klavsen	Cembalo
+Müzik kutusu	Spieluhr
+Glockenspiel (zil)	Glockenspiel
+Vibrafon	Vibraphon
+Marimba	Marimba
+Ksilofon	Xylophon
+Kalimba	Kalimba
+Çelik davul (steel drum)	Steeldrum
+Akustik gitar	Akustikgitarre
+Elektro gitar	E-Gitarre
+Bas gitar	Bassgitarre
+Bağlama (saz)	Bağlama (Saz)
+Ud	Oud
+Kanun	Kanun
+Arp	Harfe
+Yaylılar (keman grubu)	Streicher (Violinen)
+Flüt	Flöte
+Ney	Ney
+Trompet / bakır	Trompete / Blech
+Koro (aaa)	Chor (aah)
+Synth lead	Synth-Lead
+Synth pad	Synth-Pad
+Synth bas	Synth-Bass
+808 bas	808-Bass
+8-bit (oyun sesi)	8-Bit (Spielsound)
+Akor tuşları (piyano)	Akkordtasten (Klavier)
+Akor tuşları (pad, uzun)	Akkordtasten (Pad, lang)
+Akor tuşları (gitar tıngırtı)	Akkordtasten (Gitarre geschlagen)
+Davul seti (akustik)	Schlagzeug (akustisch)
+Bas davul	Bassdrum
+Trampet	Snare
+Hi-hat	Hi-Hat
+Crash zil	Crash-Becken
+Tom (ince)	Tom (hoch)
+Tom (orta)	Tom (mittel)
+Yer tomu	Standtom
+Ride zil	Ride-Becken
+Açık hat	Offene Hi-Hat
+Kenar (rim)	Rim
+Splash zil	Splash-Becken
+Cowbell	Kuhglocke
+El çırpma	Klatschen
+Tef	Tamburin
+Shaker	Shaker
+China zil	China-Becken
+Elektronik / 808 seti	Elektronisch / 808-Set
+808 kick	808-Kick
+Kick	Kick
+Snare	Snare
+Clap	Clap
+Rim	Rim
+808 tom pes	808-Tom tief
+808 tom ince	808-Tom hoch
+Crash	Crash
+Parmak şıklatma	Fingerschnipsen
+Blip	Blip
+Lazer	Laser
+Patlama	Bumm
+Darbuka ve def	Darbuka und Rahmentrommel
+Düm	Düm
+Tek	Tek
+Ka	Ka
+Şaplak	Slap
+Tirrr (çeviri)	Wirbel
+Def	Rahmentrommel
+Parmak zili	Fingerzimbeln
+Tef zilleri	Tamburin-Schellen
+Latin perküsyon	Latin-Percussion
+Konga pes	Conga tief
+Konga ince	Conga hoch
+Güiro	Güiro
+Bongo pes	Bongo tief
+Bongo ince	Bongo hoch
+Klaves	Claves
+Marakas	Maracas
+Tahta blok	Holzblock
+Orkestra vurmalıları	Orchester-Schlagwerk
+Timpani pes	Pauke tief
+Timpani ince	Pauke hoch
+Büyük davul	Große Trommel
+Gong	Gong
+Zil (çarpma)	Beckenschlag
+Üçgen (triangle)	Triangel
+El ve ayak sesleri	Body-Percussion
+Ayak vuruşu	Stampfen
+Dize vurma	Knieklatscher
+Efekt pedi	Effekt-Pad
+Yükseliş	Anstieg
+Düşüş	Abfall
+Plak cızırtısı	Plattenknistern
+Bir kez çal	Einmal spielen
+Basılı tuttukça döngü	Loop, solange gehalten
+2 kez	2-mal
+4 kez	4-mal
+8 kez	8-mal
+Bir kez	Einmal
+Sesle birlikte (ses çaldıkça)	Mit dem Sound (solange er spielt)
+Basılı tuttukça tekrar	Wiederholen, solange gehalten
+3 kez	3-mal
+Ses ve animasyon	Sound und Animation
+Satır %d, Sütun %d  ·  Zincir %d	Reihe %d, Spalte %d  ·  Kette %d
+Ses	Sound
+Bu tuşa basınca ne çalsın? Birden fazla eklersen her basışta sıradakini çalar.	Was soll beim Drücken dieser Taste spielen? Mehrere hinzufügen: jeder Druck spielt den nächsten.
+Hazır seslerden	Aus fertigen Sounds
+Projedeki seslerden	Aus Projekt-Sounds
+Şarkıdan parça	Stück aus dem Song
+Işık animasyonu	Lichtanimation
+Tuşa basınca Launchpad'de oynayacak ışık. Kare kare kendin çiziyorsun.	Licht, das auf deinem Launchpad spielt, wenn du die Taste drückst. Du zeichnest es Bild für Bild.
+Yeni animasyon	Neue Animation
+Tamam	OK
+Henüz ses yok	Noch kein Sound
+Henüz animasyon yok	Noch keine Animation
+açılamadı	nicht lesbar
+%.1f sn	%.1f s
+%d kez	%d-mal
+Animasyon da sesle birlikte dönecek	Die Animation wiederholt sich auch mit dem Sound
+Kaldır	Entfernen
+Animasyon %d	Animation %d
+%d kare	%d Bilder
+Sesle birlikte: tuşun sesi çaldığı sürece animasyon tekrar eder, ses bitince durur	Mit dem Sound: Die Animation wiederholt sich, solange der Sound der Taste spielt, und hört mit ihm auf
+Önizle	Vorschau
+Ses dosyası seç (wav, mp3, ogg, aiff)	Sound-Dateien wählen (wav, mp3, ogg, aiff)
+Perküsyon döngüleri	Percussion-Loops
+Bas döngüleri	Bass-Loops
+Melodi döngüleri	Melodie-Loops
+Akor döngüleri	Akkord-Loops
+Efekt döngüleri	Effekt-Loops
+Hoş geldin! Hangi Launchpad'in var?	Willkommen! Welches Launchpad hast du?
+Launchpad modelini seç	Wähle dein Launchpad-Modell
+Ekrandaki Launchpad seninkine benzesin diye soruyorum. Sonra ana ekrandan değiştirebilirsin.	Ich frage, damit das Launchpad auf dem Bildschirm wie deins aussieht. Du kannst es später auf dem Startbildschirm ändern.
+Geri	Zurück
+Launchpad'in yoksa da olur: herhangi birini seç, ekranda fareyle çalarsın.	Kein Launchpad? Kein Problem: Wähl irgendeins und spiel mit der Maus auf dem Bildschirm.
+Kare yan tuşlar, sağ üstte logo	Eckige Seitentasten, Logo oben rechts
+Küçük boy, kare yan tuşlar	Klein, eckige Seitentasten
+Dört tarafında yan tuş var	Seitentasten auf allen vier Seiten
+Yuvarlak yan tuşlar	Runde Seitentasten
+Yeni şarkı	Neuer Song
+Bu klasörde 'info' dosyası yok.	In diesem Ordner gibt es keine 'info'-Datei.
+Bu paket %dx%d tuş için yapılmış; sadece 8x8 kısmı çalınır.	Dieses Paket ist für %dx%d Tasten gemacht; nur der 8x8-Teil spielt.
+zip açılamadı	ZIP konnte nicht geöffnet werden
+Bu zip bir Launchpad paketi değil (içinde 'info' dosyası yok).	Dieses ZIP ist kein Launchpad-Paket (es enthält keine 'info'-Datei).
+Bir renge tıkla (kırmızı çizgili kutu = renk yok)	Klick auf eine Farbe (rot gestreiftes Feld = keine Farbe)
+Projedeki sesler	Projekt-Sounds
+Hazır sesler	Fertige Sounds
+Bu projedeki sesler	Sounds in diesem Projekt
+Bir sese tıkla, dinle. Beğendiysen Seç'e bas (Cmd/Ctrl ile birden fazla seçebilirsin).	Klick auf einen Sound zum Anhören. Wenn er dir gefällt, drück Wählen (Cmd/Strg gedrückt halten für mehrere).
+Seç	Wählen
+Ana ekran (Esc)	Startbildschirm (Esc)
+Kendin çal	Frei spielen
+Otomatik çal	Autoplay
+Adım adım	Schritt für Schritt
+Çaldığını kaydet (tuşlar + ses)	Aufnehmen, was du spielst (Tasten + Sound)
+Kayıtlar	Aufnahmen
+Tuşlara tıkla ya da Launchpad'inde çal. Sağdaki yan tuşlar zincir (sayfa) değiştirir.	Klick auf die Tasten oder spiel auf deinem Launchpad. Die Seitentasten rechts wechseln die Kette (Seite).
+Sesler yükleniyor…	Sounds werden geladen…
+Sesler yükleniyor %d / %d	Sounds werden geladen %d / %d
+%d ses dosyası açılamadı (bulunamadı ya da bozuk)	%d Sound-Dateien konnten nicht geöffnet werden (fehlen oder kaputt)
+Başa dön	Zum Anfang
+5 saniye geri	5 Sekunden zurück
+Çal / durdur (boşluk)	Abspielen / Pause (Leertaste)
+5 saniye ileri	5 Sekunden vor
+Çalma hızı	Wiedergabetempo
+Hız	Tempo
+Baştan	Neu starten
+Geri adım	Schritt zurück
+Atla	Überspringen
+Yanıp sönen tuşa bas	Drück die blinkende Taste
+Bu şarkıda otomatik çalma yok. Kayıtlar menüsünden bir kaydını otomatik çalma yapabilirsin.	Dieser Song hat kein Autoplay. Im Menü Aufnahmen kannst du eine deiner Aufnahmen zu seinem Autoplay machen.
+Bitti, tebrikler!	Fertig, gut gemacht!
+Adım %d / %d	Schritt %d / %d
+Kayıt başladı: çaldığın her şey kaydediliyor	Aufnahme gestartet: alles, was du spielst, wird aufgenommen
+Kaydedildi! Kayıtlar menüsünden dinleyebilirsin.	Gespeichert! Im Menü Aufnahmen kannst du es anhören.
+Kayıt yazılamadı	Aufnahme konnte nicht geschrieben werden
+Henüz kayıt yok. Kaydet'e basıp çal!	Noch keine Aufnahmen. Drück Speichern und spiel!
+Tuşlarla tekrar çal	Mit den Tasten nochmal spielen
+Ses dosyasını aç (.wav)	Sound-Datei öffnen (.wav)
+Bu şarkının otomatik çalması yap	Zum Autoplay dieses Songs machen
+Artık otomatik çalma ve adım adım bu kaydı kullanıyor	Autoplay und Schritt für Schritt nutzen jetzt diese Aufnahme
+Olmadı	Das hat nicht geklappt
+Kayıt klasörünü aç	Aufnahmeordner öffnen
+Kayıt çalınıyor: %s	Aufnahme läuft: %s
+Kayıt açılamadı	Aufnahme konnte nicht geöffnet werden
+Ayarlar	Einstellungen
+Görünüm	Aussehen
+Dil	Sprache
+Normal	Normal
+Büyük	Groß
+Çok büyük	Sehr groß
+Yazı boyutu	Textgröße
+Otomatik (ekrana göre)	Automatisch (nach Bildschirm)
+Normal (1×)	Normal (1×)
+Büyük (2×)	Groß (2×)
+Çok büyük (3×)	Sehr groß (3×)
+Ekran boyutu (şu an %d×; değişince uygulama yeniden açılır)	Bildschirmgröße (jetzt %d×; Änderung startet die App neu)
+Launchpad bağlantısı	Launchpad-Verbindung
+Bağlı: %s	Verbunden: %s
+Launchpad bağlı değil	Launchpad nicht verbunden
+Tuşları okuyacağı aygıt	Gerät zum Lesen der Tasten
+Işıkları yakacağı aygıt	Gerät für die Lichter
+<html>Çoğu zaman <b>Otomatik</b> doğrusunu bulur. Launchpad X'te "MIDI" yazanı seç, "DAW" yazanı değil.</html>	<html>Meistens findet <b>Automatisch</b> das richtige. Beim Launchpad X wähl das mit „MIDI“, nicht „DAW“.</html>
+Şarkı klasörünü aç	Song-Ordner öffnen
+Dil uygulama yeniden açılınca değişir. Şimdi yeniden açılsın mı?	Die Sprache ändert sich beim Neustart der App. Jetzt neu starten?
+Ekran boyutu uygulama yeniden açılınca değişir. Şimdi yeniden açılsın mı?	Die Bildschirmgröße ändert sich beim Neustart der App. Jetzt neu starten?
+Ekran boyutu	Bildschirmgröße
+Tema: %s	Design: %s
+Kapat	Schließen
+Otomatik	Automatisch
+%.2f sn	%.2f s
+Bu dosya açılamadı: %s	Diese Datei konnte nicht geöffnet werden: %s
+Şarkı eklendi: %s. Bir tuşa tıkla → Şarkıdan parça	Song hinzugefügt: %s. Klick auf eine Taste → Stück aus dem Song
+Şarkı eklenemedi	Song konnte nicht hinzugefügt werden
+Şarkı inceleniyor…	Song wird analysiert…
+Akıllı kesim: parçayı vuruşun tam üstünden kes	Smart Cut: das Stück genau auf dem Beat schneiden
+½ vuruş	½ Schlag
+1 vuruş	1 Schlag
+2 vuruş	2 Schläge
+1 ölçü	1 Takt
+Tüm şarkı (tıkla: oraya git)	Ganzer Song (Klick: dorthin springen)
+Yakından bak: tıkla = başlangıç, sürükle = uzunluk. Mavi yerler başka tuşlarda kullanıldı.	Nahansicht: Klick = Start, Ziehen = Länge. Blaue Stellen sind schon auf anderen Tasten.
+Uzunluk	Länge
+Başa sar	Zurückspulen
+Hepsini otomatik dağıt…	Alles automatisch verteilen…
+Bu tuşa ekle	Auf diese Taste
+Ekle, sonraki tuşa geç	Hinzufügen, zur nächsten Taste
+Şarkıdan parça → Satır %d, Sütun %d  ·  Zincir %d	Stück aus dem Song → Reihe %d, Spalte %d  ·  Kette %d
+Şarkının sonuna geldin. "Başa sar" ile baştan başlayabilirsin.	Du bist am Ende des Songs. Mit „Zurückspulen“ fängst du von vorne an.
+Başlangıç %s   →   Bitiş %s   (şarkı %s)	Start %s   →   Ende %s   (Song %s)
+Parça eklenemedi	Stück konnte nicht hinzugefügt werden
+Parça eklendi. Sonraki tuş kaldığı yerden devam edecek.	Stück hinzugefügt. Die nächste Taste macht dort weiter.
+Bu zincirin son tuşuna geldin. Yeni zincir ekleyip devam edebilirsin.	Das ist die letzte Taste dieser Kette. Füg eine neue Kette hinzu, um weiterzumachen.
+Tempo ≈ %d BPM	Tempo ≈ %d BPM
+(emin değilim)	(nicht sicher)
+Tempo bulunamadı (akıllı kesim kapalı)	Kein Tempo gefunden (Smart Cut aus)
+Şarkıyı tuşlara dağıt	Song auf die Tasten verteilen
+Bütün şarkıyı tuşlara dağıt	Den ganzen Song auf die Tasten verteilen
+<html>Tempo ≈ %d BPM buldum. Şarkıyı vuruşlarına göre keser, boş tuşlara sırayla dizerim<br>(soldan sağa, satır satır; dolunca sonraki zincire geçerim).</html>	<html>Ich habe ein Tempo von ≈ %d BPM gefunden. Ich schneide den Song auf seinen Beats und lege die Stücke der Reihe nach auf freie Tasten<br>(links nach rechts, Reihe für Reihe; wenn voll, geht es mit der nächsten Kette weiter).</html>
+<html>Tempo bulamadım; şarkıyı eşit saniyelere bölerim ve boş tuşlara sırayla dizerim.</html>	<html>Ich habe kein Tempo gefunden; ich schneide den Song in gleiche Sekunden und lege die Stücke der Reihe nach auf freie Tasten.</html>
+1 ölçü (4 vuruş)	1 Takt (4 Schläge)
+2 ölçü (8 vuruş)	2 Takte (8 Schläge)
+Her tuşa ne kadar düşsün?	Wie viel soll jede Taste bekommen?
+Şarkının başından	Vom Anfang des Songs
+Kaldığı yerden (%s)	Ab der letzten Stelle (%s)
+Her tuşa ışık animasyonu da koy	Auch eine Lichtanimation auf jede Taste
+Otomatik çalmayı da yap (Otomatik çal ve Adım adım bu sırayla çalışsın)	Auch das Autoplay machen (Autoplay und Schritt für Schritt folgen dieser Reihenfolge)
+Yaklaşık %d tuş kullanılacak (%d zincir kadar)	Etwa %d Tasten werden benutzt (etwa %d Ketten)
+Yaklaşık %d tuş gerekiyor ama %d boş tuş var; sığmayan kısım dışarıda kalır. Daha uzun parça seç.	Etwa %d Tasten werden gebraucht, aber es gibt %d freie; was nicht passt, fällt weg. Wähle längere Stücke.
+Dağıt	Verteilen
+%d tuşa dağıttım.	Auf %d Tasten verteilt.
+Çal → Otomatik çal ile dinleyebilirsin.	Hör es dir mit Spielen → Autoplay an.
+Dağıtılamadı	Verteilen fehlgeschlagen
+Davul	Schlagzeug
+Bas	Bass
+Pluck	Pluck
+Efekt	Effekte
+Gece (turuncu)	Nacht (orange)
+Neon (pembe-mor)	Neon (pink-lila)
+Okyanus (mavi)	Ozean (blau)
+Orman (yeşil)	Wald (grün)
+Gün batımı (kızıl)	Sonnenuntergang (rot)
+Yüksek kontrast	Hoher Kontrast
+Yükleniyor: %s	Wird geladen: %s
+Yüklendi: %s	Geladen: %s
+Kaydedildi: %s	Gespeichert: %s
+Zincir %d	Kette %d
+yatay	waagerecht
+dikey	senkrecht
+Lofi	Lo-fi
+Funk	Funk
+House	House
+Techno	Techno
+Reggaeton	Reggaeton
+Drum and bass	Drum and Bass
+Trap hat kosusu	Trap-Hat-Wirbel
+Disko	Disco
+Darbuka maksum	Darbuka Maksum
+Karsilama 9-8	Karşılama 9/8
+Sadece kick	Nur Kick
+Sadece el cirpma	Nur Klatschen
+Rock	Rock
+Konga	Conga
+Bongo	Bongo
+Latin karisik	Latin-Mix
+Darbuka dolu	Volle Darbuka
+Tahta ve ucgen	Holz und Triangel
+Kalp atisi	Herzschlag
+Lam sekizlik	Am Achtel
+House bas	House-Bass
+808 kayan	808-Slide
+Funk bas	Funk-Bass
+Lam-Fa-Do-Sol bas	Am-F-C-G Bass
+Arp Lam	Arp Am
+Arp Lam-Fa-Do-Sol	Arp Am-F-C-G
+Zil melodisi	Glocken-Melodie
+Piyano house	Piano-House
+Saz hicaz	Saz Hicaz
+8-bit melodi	8-Bit-Melodie
+Muzik kutusu	Spieluhr
+Lam-Fa-Do-Sol piyano	Am-F-C-G Klavier
+Lam-Fa-Do-Sol pad	Am-F-C-G Pad
+Gitar tingirti	Gitarre geschlagen
+Rhodes	Rhodes
+Yaylilar Lam-Fa	Streicher Am-F
+Yagmur	Regen
+Uzay ambiyansi	Weltraum-Ambient
+Plak cizirtisi	Plattenknistern
+Yukselis 4 olcu	Anstieg 4 Takte
+El cirpma	Klatschen
+Hi-hat kapali	Hi-Hat geschlossen
+Hi-hat acik	Hi-Hat offen
+Tom yuksek	Tom hoch
+Tom alcak	Tom tief
+Zil	Becken
+Ritim	Beat
+Ritim 140 trap	Beat 140 Trap
+Sadece hi-hat	Nur Hi-Hat
+Lam	Am
+Rem	Dm
+Mim	Em
+Yukselis	Anstieg
+Dusus	Abfall
+La2	A2
+Do2	C2
+Re2	D2

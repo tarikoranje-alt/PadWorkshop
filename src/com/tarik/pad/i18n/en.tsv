@@ -1,0 +1,601 @@
+# Pad Workshop çevirisi: en. Biçim: türkçe<TAB>çeviri
+Yeniden başlatılamadı. Uygulamayı kapatıp kendin aç.	Couldn't restart. Close the app and open it again yourself.
+Şarkı açılamadı	Couldn't open the song
+Açılamadı: %s	Couldn't open: %s
+Ses çıkışı açılamadı: %s	Couldn't open the sound output: %s
+Bar ekle	Add bar
+Barı düzenle	Edit bar
+Satır %d, Sütun %d tuşundan başlayan bar	Bar starting at row %d, column %d
+Hangi yöne uzansın?	Which way should it go?
+Sola	Left
+Sağa	Right
+Yukarı	Up
+Aşağı	Down
+%d tuş	%d keys
+Ne kadar uzasın?	How long should it be?
+Bu bar neyi kontrol etsin?	What should this bar control?
+YENİ	NEW
+Döngü seçilmedi	No loop chosen
+Döngü: %s	Loop: %s
+Ses eklenemedi	Couldn't add the sound
+Hazır döngülerden	From ready-made loops
+Ritim döngüleri	Beat loops
+Bilgisayardan	From computer
+Döngü dosyası seç (wav, mp3, ogg)	Choose a loop file (wav, mp3, ogg)
+Projedekilerden	From this project
+Dinle	Listen
+Barın rengi	Bar color
+<html>Çalarken: barın başına basınca döngü kısık başlar, sonuna doğru bastıkça sesi artar.<br>Sadece bu döngünün sesi değişir. Başındaki tuşa tekrar basınca döngü durur.</html>	<html>While playing: press the start of the bar and the loop starts quiet; press further along and it gets louder.<br>Only this loop's volume changes. Press the first key again to stop the loop.</html>
+<html>Çalarken: barın başına basarsan efekt hafif, sonuna basarsan en güçlü olur.<br>Başındaki tuşa tekrar basınca efekt kapanır.</html>	<html>While playing: press the start of the bar for a light effect, the end for the strongest.<br>Press the first key again to turn the effect off.</html>
+Vazgeç	Cancel
+Barı ekle	Add bar
+Kaydet	Save
+Önce bir döngü seç: Hazır döngülerden, Bilgisayardan ya da Projedekilerden.	Choose a loop first: from ready-made loops, from your computer or from this project.
+Döngü	Loop
+Bu bar başka bir barın üstüne geliyor. Yönünü ya da uzunluğunu değiştir.	This bar overlaps another bar. Change its direction or length.
+Çakışma	Overlap
+%d tuşta ses var. Bar olan tuşlar ses çalmaz, efekt ayarlar. Devam edilsin mi?	%d keys have sounds. Keys under a bar don't play sounds, they set the effect. Continue?
+Dikkat	Warning
+%s barı eklendi. Dene modunda ya da Launchpad'de basıp dinle.	%s bar added. Press it in Try mode or on your Launchpad to hear it.
+Düzenle	Edit
+Dene	Try
+Şarkı yapma ekranı	Song making screen
+Tuşa tıklayınca ses/animasyon/bar menüsü açılır	Clicking a key opens the sound/animation/bar menu
+Tuşa tıklayınca çalar (Launchpad'de her zaman çalar)	Clicking a key plays it (your Launchpad always plays)
+Proje	Project
+Çal	Play
+Bir tuşa tıkla: ses/animasyon, bar ya da enstrüman ekle · Yan tuşlara tıklayıp renk ver · Launchpad'inde bastığın tuş çalar	Click a key: add a sound/animation, bar or instrument · Click the side keys to color them · Keys you press on your Launchpad play
+Satır %d, Sütun %d · Zincir %d	Row %d, column %d · Chain %d
+ses yok	no sound
+%d ses	%d sounds
+animasyon yok	no animation
+%d animasyon	%d animations
+%s barının parçası	part of the %s bar
+Döngü (%s)	Loop (%s)
+Logo	Logo
+Üst tuş %d	Top key %d
+Sağ tuş %d (zincir %d)	Right key %d (chain %d)
+Alt tuş %d	Bottom key %d
+Sol tuş %d	Left key %d
+Zincir ekle	Add chain
+Zincir %1$d eklendi. Launchpad'de sağdaki %1$d. tuş bu zinciri açar.	Chain %1$d added. The %1$d. key on the right of your Launchpad opens this chain.
+Satır %d · Sütun %d	Row %d · Column %d
+Ses ve animasyon…	Sound and animation…
+Bar ekle…	Add bar…
+Şarkıdan parça…	Piece of the song…
+Şarkı ekle, parça parça ver…	Add a song, give it out piece by piece…
+Bir şarkının sıradaki parçasını bu tuşa ver; sonraki tuş kaldığı yerden devam eder	Give the next piece of a song to this key; the next key continues where it left off
+Enstrüman ekle…	Add instrument…
+Hazır piyano, davul seti, gitar… Tuşları enstrümana benzer dizilir	Ready-made piano, drum kit, guitar… Keys are laid out like the instrument
+%s: düzenle / taşı / boyutla…	%s: edit / move / resize…
+%s: kaldır	%s: remove
+%s kaldırıldı	%s removed
+Barı düzenle (%s)…	Edit bar (%s)…
+Barı sil	Delete bar
+Dene (çal)	Try (play)
+Kopyala	Copy
+Kopyalandı. Başka bir tuşa tıklayıp Yapıştır de.	Copied. Click another key and choose Paste.
+Yapıştır	Paste
+Tuşu temizle	Clear key
+Zincir %d'e geç	Go to chain %d
+Zincir %d ekle	Add chain %d
+Rengini seç…	Choose its color…
+%s rengi	%s color
+Tüm üst tuşlara aynı rengi ver…	Give all top keys the same color…
+Tüm sağ tuşlara aynı rengi ver…	Give all right keys the same color…
+Renk	Color
+Rengi kaldır	Remove color
+Adı ve yapımcı…	Name and producer…
+Şarkının adı	Song name
+Yapımcı	Producer
+Proje bilgisi	Project info
+ZIP olarak dışa aktar…	Export as ZIP…
+Klasörünü aç	Open its folder
+Şarkı dosyası ekle…	Add a song file…
+Şarkı dosyasını değiştir… (%s)	Change the song file… (%s)
+Şarkı değişince "kaldığı yer" baştan başlar. Tuşlara verdiğin parçalar silinmez. Devam?	When the song changes, "where it left off" starts from the beginning. Pieces you gave to keys stay. Continue?
+Şarkı	Song
+Şarkıyı tuşlara otomatik dağıt…	Spread the song over the keys automatically…
+Projeyi sil…	Delete project…
+Zincir %d'i sil	Delete chain %d
+Zincir %d ve içindeki tüm ses/animasyonlar silinsin mi?	Delete chain %d and all sounds/animations in it?
+Zinciri sil	Delete chain
+Kaydedilemedi	Couldn't save
+Önceki kareyi soluk göster	Show the previous frame faintly
+Sonda ışıkları söndür	Turn lights off at the end
+Kalem	Pen
+Silgi	Eraser
+Kova	Bucket
+Söndür	Turn off
+Işık animasyonu · Satır %d, Sütun %d	Light animation · Row %d, column %d
+Araç	Tool
+Bu animasyonda koyduğun ışığı kaldırır (sağ tık da siler)	Removes a light you placed in this animation (right click erases too)
+Söndür işareti koyar: o anda bu tuşta hangi ışık yanıyorsa (başka tuşun animasyonu bile olsa) söner	Places an off mark: whatever light is on at this key at that moment (even from another key's animation) turns off
+Tıkla ya da sürükle: boyar (sağ tık siler)	Click or drag: paint (right click erases)
+Tüm 8x8 alanı seçili renge boyar	Paints the whole 8x8 area in the selected color
+Özel renk…	Custom color…
+Özel renk	Custom color
+Hazır desen ekle	Add a ready-made pattern
+Seçili renkle ekle	Add in selected color
+Bu tuştan başlayan hazır kareler eklenir; sonra istediğin gibi değiştirebilirsin	Ready-made frames starting from this key are added; then change them however you like
+Animasyon bitince yanık kalan tuşlar sönsün	Keys still lit when the animation ends turn off
+Oynat	Play
+Yeni kare	New frame
+Bu karenin kopyasını sonrasına ekler	Adds a copy of this frame after it
+Boş kare	Empty frame
+Sil	Delete
+Kareyi sola taşı	Move frame left
+Kareyi sağa taşı	Move frame right
+Temizle	Clear
+Geri al	Undo
+Hepsine	All
+Bu süreyi bütün karelere uygula	Apply this duration to all frames
+Süre	Duration
+Tıkla/sürükle: boya · Sağ tık: sil · Söndür: o tuştaki ışığı kapatan işaret · Launchpad'de bastığın tuş da boyanır · ← → kareler arası · Boşluk: oynat · Ctrl/Cmd+Z: geri al	Click/drag: paint · Right click: erase · Turn off: a mark that turns off the light at that key · Keys you press on your Launchpad get painted too · ← → between frames · Space: play · Ctrl/Cmd+Z: undo
+renk yok	no color
+renk %d	color %d
+Kare %d / %d	Frame %d / %d
+Durdur	Stop
+Yanıp sön	Blink
+Halka dalgası	Ring wave
+Artı dalgası	Plus wave
+Çapraz dalga	Diagonal wave
+Satır ve sütun	Row and column
+Ekran flaşı	Screen flash
+Yağmur	Rain
+Gökkuşağı halka	Rainbow ring
+Kıvılcım	Sparkle
+Soldan sağa süpürme	Left to right sweep
+Ses düzeyi	Volume
+Barı doldurdukça ses yükselir	The more you fill the bar, the louder it gets
+Boğukluk	Muffle
+Ses sanki duvarın arkasından gelir	Sounds like it's coming from behind a wall
+İncelik	Thin
+Kalın sesler kesilir, ses incelir	Low sounds are cut, the sound gets thinner
+Robotlaşma	Robot
+Ses metalik robot sesine döner	Turns into a metallic robot voice
+Eski oyun	Old game
+Ses bozuk 8-bit oyun sesi gibi olur	Sounds like a crunchy 8-bit game
+Telefon	Telephone
+Ses eski bir telefondan geliyor gibi	Sounds like it's coming from an old phone
+Distorsiyon	Distortion
+Ses kalınlaşır ve cızırdar	The sound gets thick and crackly
+Titreme	Tremolo
+Ses hızlıca açılıp kısılır	The sound quickly turns up and down
+Uzay	Space
+Ses dalgalanır, uçan daire gibi	The sound wobbles like a flying saucer
+Eko	Echo
+Ses dağlarda yankılanır gibi tekrar eder	The sound repeats like an echo in the mountains
+Büyük salon	Big hall
+Ses kocaman bir salonda çalınıyor gibi	Sounds like it's playing in a huge hall
+Hızlan / incel	Speed up / higher
+Sesler hızlanır ve incelir	Sounds play faster and higher
+Yavaşla / kalınlaş	Slow down / lower
+Sesler yavaşlar ve kalınlaşır	Sounds play slower and lower
+Döngü sesi	Loop sound
+Seçtiğin döngü çalar; bar yükseldikçe sadece onun sesi artar	The loop you chose plays; the higher the bar, the louder only that loop gets
+Launchpad modelini değiştir	Change Launchpad model
+Ayarlar: tema, ekran boyutu, MIDI aygıtı	Settings: language, theme, screen size, MIDI device
+Tema	Theme
+Tema ve yazı boyutu	Theme and text size
+Şarkıların	Your songs
+ZIP yükle	Load ZIP
+Yeni proje	New project
+Bırakılan dosya okunamadı	Couldn't read the dropped file
+● Launchpad bağlı	● Launchpad connected
+○ Launchpad bağlı değil	○ Launchpad not connected
+Takınca kendiliğinden bağlanır. Ekranda fareyle de çalabilirsin.	Connects by itself when you plug it in. You can also play on screen with the mouse.
+<html><div style='text-align:center'><b style='font-size:15pt'>Henüz şarkın yok</b><br><br>Hazır bir Launchpad paketi (.zip) varsa buraya sürükle bırak<br>ya da <b>ZIP yükle</b>'ye bas.<br><br>Kendi şarkını yapmak için <b>Yeni proje</b>.</div></html>	<html><div style='text-align:center'><b style='font-size:15pt'>No songs yet</b><br><br>If you have a ready-made Launchpad pack (.zip), drag and drop it here<br>or press <b>Load ZIP</b>.<br><br>To make your own song, press <b>New project</b>.</div></html>
+Launchpad paketi (.zip) seç	Choose a Launchpad pack (.zip)
+ZIP yüklenemedi	Couldn't load the ZIP
+Örn: İlk şarkım	E.g. My first song
+Seçilmedi (sonra da ekleyebilirsin)	Not chosen (you can add one later)
+Şarkı dosyası seç…	Choose a song file…
+Şarkı dosyası seç (mp3, wav, ogg…)	Choose a song file (mp3, wav, ogg…)
+<html>İsteğe bağlı: bir şarkı eklersen onu parça parça tuşlara verebilirsin<br>(ya da tek tuşla bütün şarkıyı otomatik dağıtabilirsin).</html>	<html>Optional: if you add a song, you can give it to keys piece by piece<br>(or spread the whole song over the keys with one click).</html>
+Oluştur	Create
+Proje oluşturulamadı	Couldn't create the project
+%d zincir · %d ses · %d ışık	%d chains · %d sounds · %d lights
+otomatik çalma	autoplay
+Diğer: dışa aktar, klasör, ad değiştir, sil	More: export, folder, rename, delete
+Projeyi sil	Delete project
+ZIP olarak dışa aktar	Export as ZIP
+Adını değiştir	Rename
+"%s" silinsin mi?	Delete "%s"?
+Çöp kutusuna gider, oradan geri alabilirsin.	It goes to the trash, you can restore it from there.
+Bu geri alınamaz: sesleri, ışıkları ve kayıtları da silinir.	This can't be undone: its sounds, lights and recordings are deleted too.
+Silinemedi: %s	Couldn't delete: %s
+"%s" silindi	"%s" deleted
+Yeni ad:	New name:
+Değiştirilemedi	Couldn't change it
+ZIP olarak kaydet	Save as ZIP
+Dışa aktarılamadı	Couldn't export
+Dolu tuşların üstüne yaz	Write over keys that already have sounds
+Enstrümanı düzenle	Edit instrument
+Enstrüman ekle	Add instrument
+Enstrümanın üstüne tıkla: dinle · Sürükle: taşı · Boş bir yere tıkla: oraya taşı	Click on the instrument: listen · Drag: move · Click an empty spot: move there
+Genişlik	Width
+Yükseklik	Height
+Boyut (kaç tuşa kaç tuş)	Size (keys by keys)
+Yer (oklarla ya da sürükleyerek taşı)	Position (move with the arrows or by dragging)
+Tuş dizilimi	Key layout
+Ton ve oktav	Key and octave
+Oktav	Octave
+Gam (renkli tuşlar bu gamın notaları)	Scale (colored keys are notes of this scale)
+Basınca ışık	Light on press
+Güncelle	Update
+Yerleştir	Place
+Enstrümanı kaldır	Remove instrument
+Enstrüman kaldırıldı	Instrument removed
+(bu sette %d parça var)	(this kit has %d parts)
+%d tuş zaten dolu: üstüne yazılacak.	%d keys already have sounds: they will be overwritten.
+%d tuş zaten dolu: atlanacak.	%d keys already have sounds: they will be skipped.
+%d tuş bir barın parçası: atlanacak.	%d keys are part of a bar: they will be skipped.
+Hepsi boş tuşlara gelecek.	Everything lands on empty keys.
+Sesler hazırlanıyor…	Preparing sounds…
+%s yerleştirildi: %d tuş. Dene modunda ya da Launchpad'de çalabilirsin.	%s placed: %d keys. Play it in Try mode or on your Launchpad.
+Enstrüman yerleştirilemedi	Couldn't place the instrument
+Piyano gibi (beyaz + siyah tuşlar)	Like a piano (white + black keys)
+Gam ızgarası (her satır 3 nota yukarı)	Scale grid (each row 3 notes higher)
+Gitar gibi (her satır bir tel, her sütun bir perde)	Like a guitar (each row a string, each column a fret)
+Sıralı (soldan sağa, alttan üste)	In order (left to right, bottom to top)
+Kromatik ızgara (her satır 5 yarım ses yukarı)	Chromatic grid (each row 5 semitones higher)
+Kalimba gibi (pes ses ortada, dışa doğru incelir)	Like a kalimba (low notes in the middle, higher toward the edges)
+Akorlar	Chords
+Do	C
+Do#	C#
+Re	D
+Re#	D#
+Mi	E
+Fa	F
+Fa#	F#
+Sol	G
+Sol#	G#
+La	A
+La#	A#
+Si	B
+Majör	Major
+Minör	Minor
+Pentatonik (majör)	Pentatonic (major)
+Pentatonik (minör)	Pentatonic (minor)
+Blues	Blues
+Hicaz	Hijaz
+Dorian	Dorian
+Kromatik (hepsi)	Chromatic (all)
+Işık yok	No light
+Basılı tuttukça tuş beyaz yansın	Key lights white while held
+Halka dalgası yayılsın	Ring wave spreads out
+Artı dalgası yayılsın	Plus wave spreads out
+Tuşlu	Keys
+Zilli ve tahta (notalı)	Bells and wood (tuned)
+Telli	Strings (plucked)
+Üflemeli ve yaylı	Wind and bowed
+Synth	Synth
+Davul ve perküsyon	Drums and percussion
+Piyano	Piano
+Elektrik piyano	Electric piano
+Org	Organ
+Akordeon	Accordion
+Klavsen	Harpsichord
+Müzik kutusu	Music box
+Glockenspiel (zil)	Glockenspiel
+Vibrafon	Vibraphone
+Marimba	Marimba
+Ksilofon	Xylophone
+Kalimba	Kalimba
+Çelik davul (steel drum)	Steel drum
+Akustik gitar	Acoustic guitar
+Elektro gitar	Electric guitar
+Bas gitar	Bass guitar
+Bağlama (saz)	Bağlama (saz)
+Ud	Oud
+Kanun	Kanun
+Arp	Harp
+Yaylılar (keman grubu)	Strings (violin section)
+Flüt	Flute
+Ney	Ney
+Trompet / bakır	Trumpet / brass
+Koro (aaa)	Choir (aah)
+Synth lead	Synth lead
+Synth pad	Synth pad
+Synth bas	Synth bass
+808 bas	808 bass
+8-bit (oyun sesi)	8-bit (game sound)
+Akor tuşları (piyano)	Chord keys (piano)
+Akor tuşları (pad, uzun)	Chord keys (pad, long)
+Akor tuşları (gitar tıngırtı)	Chord keys (guitar strum)
+Davul seti (akustik)	Drum kit (acoustic)
+Bas davul	Kick drum
+Trampet	Snare
+Hi-hat	Hi-hat
+Crash zil	Crash cymbal
+Tom (ince)	Tom (high)
+Tom (orta)	Tom (mid)
+Yer tomu	Floor tom
+Ride zil	Ride cymbal
+Açık hat	Open hat
+Kenar (rim)	Rim
+Splash zil	Splash cymbal
+Cowbell	Cowbell
+El çırpma	Clap
+Tef	Tambourine
+Shaker	Shaker
+China zil	China cymbal
+Elektronik / 808 seti	Electronic / 808 kit
+808 kick	808 kick
+Kick	Kick
+Snare	Snare
+Clap	Clap
+Rim	Rim
+808 tom pes	808 tom low
+808 tom ince	808 tom high
+Crash	Crash
+Parmak şıklatma	Finger snap
+Blip	Blip
+Lazer	Laser
+Patlama	Boom
+Darbuka ve def	Darbuka and frame drum
+Düm	Dum
+Tek	Tek
+Ka	Ka
+Şaplak	Slap
+Tirrr (çeviri)	Roll
+Def	Frame drum
+Parmak zili	Finger cymbals
+Tef zilleri	Tambourine jingles
+Latin perküsyon	Latin percussion
+Konga pes	Conga low
+Konga ince	Conga high
+Güiro	Güiro
+Bongo pes	Bongo low
+Bongo ince	Bongo high
+Klaves	Claves
+Marakas	Maracas
+Tahta blok	Wood block
+Orkestra vurmalıları	Orchestral percussion
+Timpani pes	Timpani low
+Timpani ince	Timpani high
+Büyük davul	Bass drum
+Gong	Gong
+Zil (çarpma)	Cymbal crash
+Üçgen (triangle)	Triangle
+El ve ayak sesleri	Body percussion
+Ayak vuruşu	Stomp
+Dize vurma	Knee slap
+Efekt pedi	Effects pad
+Yükseliş	Riser
+Düşüş	Drop
+Plak cızırtısı	Vinyl crackle
+Bir kez çal	Play once
+Basılı tuttukça döngü	Loop while held
+2 kez	2 times
+4 kez	4 times
+8 kez	8 times
+Bir kez	Once
+Sesle birlikte (ses çaldıkça)	With the sound (while it plays)
+Basılı tuttukça tekrar	Repeat while held
+3 kez	3 times
+Ses ve animasyon	Sound and animation
+Satır %d, Sütun %d  ·  Zincir %d	Row %d, column %d  ·  Chain %d
+Ses	Sound
+Bu tuşa basınca ne çalsın? Birden fazla eklersen her basışta sıradakini çalar.	What should play when you press this key? Add more than one and each press plays the next.
+Hazır seslerden	From ready-made sounds
+Projedeki seslerden	From project sounds
+Şarkıdan parça	Piece of the song
+Işık animasyonu	Light animation
+Tuşa basınca Launchpad'de oynayacak ışık. Kare kare kendin çiziyorsun.	Light that plays on your Launchpad when you press the key. You draw it frame by frame.
+Yeni animasyon	New animation
+Tamam	OK
+Henüz ses yok	No sound yet
+Henüz animasyon yok	No animation yet
+açılamadı	couldn't open
+%.1f sn	%.1f s
+%d kez	%d times
+Animasyon da sesle birlikte dönecek	The animation will loop with the sound too
+Kaldır	Remove
+Animasyon %d	Animation %d
+%d kare	%d frames
+Sesle birlikte: tuşun sesi çaldığı sürece animasyon tekrar eder, ses bitince durur	With the sound: the animation repeats as long as the key's sound plays and stops when it ends
+Önizle	Preview
+Ses dosyası seç (wav, mp3, ogg, aiff)	Choose sound files (wav, mp3, ogg, aiff)
+Perküsyon döngüleri	Percussion loops
+Bas döngüleri	Bass loops
+Melodi döngüleri	Melody loops
+Akor döngüleri	Chord loops
+Efekt döngüleri	Effect loops
+Hoş geldin! Hangi Launchpad'in var?	Welcome! Which Launchpad do you have?
+Launchpad modelini seç	Choose your Launchpad model
+Ekrandaki Launchpad seninkine benzesin diye soruyorum. Sonra ana ekrandan değiştirebilirsin.	I'm asking so the Launchpad on screen looks like yours. You can change it later from the home screen.
+Geri	Back
+Launchpad'in yoksa da olur: herhangi birini seç, ekranda fareyle çalarsın.	No Launchpad? That's fine: pick any one and play on screen with the mouse.
+Kare yan tuşlar, sağ üstte logo	Square side keys, logo top right
+Küçük boy, kare yan tuşlar	Small size, square side keys
+Dört tarafında yan tuş var	Side keys on all four sides
+Yuvarlak yan tuşlar	Round side keys
+Yeni şarkı	New song
+Bu klasörde 'info' dosyası yok.	There is no 'info' file in this folder.
+Bu paket %dx%d tuş için yapılmış; sadece 8x8 kısmı çalınır.	This pack was made for %dx%d keys; only the 8x8 part plays.
+zip açılamadı	couldn't open the zip
+Bu zip bir Launchpad paketi değil (içinde 'info' dosyası yok).	This zip isn't a Launchpad pack (there is no 'info' file in it).
+Bir renge tıkla (kırmızı çizgili kutu = renk yok)	Click a color (red striped box = no color)
+Projedeki sesler	Project sounds
+Hazır sesler	Ready-made sounds
+Bu projedeki sesler	Sounds in this project
+Bir sese tıkla, dinle. Beğendiysen Seç'e bas (Cmd/Ctrl ile birden fazla seçebilirsin).	Click a sound to hear it. If you like it press Choose (hold Cmd/Ctrl to choose several).
+Seç	Choose
+Ana ekran (Esc)	Home screen (Esc)
+Kendin çal	Free play
+Otomatik çal	Autoplay
+Adım adım	Step by step
+Çaldığını kaydet (tuşlar + ses)	Record what you play (keys + sound)
+Kayıtlar	Recordings
+Tuşlara tıkla ya da Launchpad'inde çal. Sağdaki yan tuşlar zincir (sayfa) değiştirir.	Click the keys or play on your Launchpad. The side keys on the right switch chains (pages).
+Sesler yükleniyor…	Loading sounds…
+Sesler yükleniyor %d / %d	Loading sounds %d / %d
+%d ses dosyası açılamadı (bulunamadı ya da bozuk)	%d sound files couldn't be opened (missing or broken)
+Başa dön	Back to start
+5 saniye geri	Back 5 seconds
+Çal / durdur (boşluk)	Play / pause (space)
+5 saniye ileri	Forward 5 seconds
+Çalma hızı	Playback speed
+Hız	Speed
+Baştan	Restart
+Geri adım	Step back
+Atla	Skip
+Yanıp sönen tuşa bas	Press the blinking key
+Bu şarkıda otomatik çalma yok. Kayıtlar menüsünden bir kaydını otomatik çalma yapabilirsin.	This song has no autoplay. You can turn one of your recordings into its autoplay from the Recordings menu.
+Bitti, tebrikler!	Done, well played!
+Adım %d / %d	Step %d / %d
+Kayıt başladı: çaldığın her şey kaydediliyor	Recording started: everything you play is being recorded
+Kaydedildi! Kayıtlar menüsünden dinleyebilirsin.	Saved! You can listen to it from the Recordings menu.
+Kayıt yazılamadı	Couldn't write the recording
+Henüz kayıt yok. Kaydet'e basıp çal!	No recordings yet. Press Save and play!
+Tuşlarla tekrar çal	Play again with the keys
+Ses dosyasını aç (.wav)	Open the sound file (.wav)
+Bu şarkının otomatik çalması yap	Make this the song's autoplay
+Artık otomatik çalma ve adım adım bu kaydı kullanıyor	Autoplay and step by step now use this recording
+Olmadı	That didn't work
+Kayıt klasörünü aç	Open recordings folder
+Kayıt çalınıyor: %s	Playing recording: %s
+Kayıt açılamadı	Couldn't open the recording
+Ayarlar	Settings
+Görünüm	Appearance
+Dil	Language
+Normal	Normal
+Büyük	Large
+Çok büyük	Extra large
+Yazı boyutu	Text size
+Otomatik (ekrana göre)	Automatic (based on screen)
+Normal (1×)	Normal (1×)
+Büyük (2×)	Large (2×)
+Çok büyük (3×)	Extra large (3×)
+Ekran boyutu (şu an %d×; değişince uygulama yeniden açılır)	Screen size (now %d×; changing it restarts the app)
+Launchpad bağlantısı	Launchpad connection
+Bağlı: %s	Connected: %s
+Launchpad bağlı değil	Launchpad not connected
+Tuşları okuyacağı aygıt	Device to read keys from
+Işıkları yakacağı aygıt	Device to light up
+<html>Çoğu zaman <b>Otomatik</b> doğrusunu bulur. Launchpad X'te "MIDI" yazanı seç, "DAW" yazanı değil.</html>	<html>Most of the time <b>Automatic</b> finds the right one. On Launchpad X pick the one that says "MIDI", not "DAW".</html>
+Şarkı klasörünü aç	Open songs folder
+Dil uygulama yeniden açılınca değişir. Şimdi yeniden açılsın mı?	The language changes when the app restarts. Restart now?
+Ekran boyutu uygulama yeniden açılınca değişir. Şimdi yeniden açılsın mı?	The screen size changes when the app restarts. Restart now?
+Ekran boyutu	Screen size
+Tema: %s	Theme: %s
+Kapat	Close
+Otomatik	Automatic
+%.2f sn	%.2f s
+Bu dosya açılamadı: %s	Couldn't open this file: %s
+Şarkı eklendi: %s. Bir tuşa tıkla → Şarkıdan parça	Song added: %s. Click a key → Piece of the song
+Şarkı eklenemedi	Couldn't add the song
+Şarkı inceleniyor…	Analyzing the song…
+Akıllı kesim: parçayı vuruşun tam üstünden kes	Smart cut: cut the piece right on the beat
+½ vuruş	½ beat
+1 vuruş	1 beat
+2 vuruş	2 beats
+1 ölçü	1 bar
+Tüm şarkı (tıkla: oraya git)	Whole song (click: go there)
+Yakından bak: tıkla = başlangıç, sürükle = uzunluk. Mavi yerler başka tuşlarda kullanıldı.	Close-up: click = start, drag = length. Blue parts are already used on other keys.
+Uzunluk	Length
+Başa sar	Rewind
+Hepsini otomatik dağıt…	Spread it all automatically…
+Bu tuşa ekle	Add to this key
+Ekle, sonraki tuşa geç	Add, go to next key
+Şarkıdan parça → Satır %d, Sütun %d  ·  Zincir %d	Piece of the song → Row %d, column %d  ·  Chain %d
+Şarkının sonuna geldin. "Başa sar" ile baştan başlayabilirsin.	You reached the end of the song. Press "Rewind" to start from the beginning.
+Başlangıç %s   →   Bitiş %s   (şarkı %s)	Start %s   →   End %s   (song %s)
+Parça eklenemedi	Couldn't add the piece
+Parça eklendi. Sonraki tuş kaldığı yerden devam edecek.	Piece added. The next key continues where it left off.
+Bu zincirin son tuşuna geldin. Yeni zincir ekleyip devam edebilirsin.	You reached the last key of this chain. Add a new chain to continue.
+Tempo ≈ %d BPM	Tempo ≈ %d BPM
+(emin değilim)	(not sure)
+Tempo bulunamadı (akıllı kesim kapalı)	No tempo found (smart cut off)
+Şarkıyı tuşlara dağıt	Spread the song over the keys
+Bütün şarkıyı tuşlara dağıt	Spread the whole song over the keys
+<html>Tempo ≈ %d BPM buldum. Şarkıyı vuruşlarına göre keser, boş tuşlara sırayla dizerim<br>(soldan sağa, satır satır; dolunca sonraki zincire geçerim).</html>	<html>I found a tempo of ≈ %d BPM. I'll cut the song on its beats and put the pieces on empty keys in order<br>(left to right, row by row; when it's full I move on to the next chain).</html>
+<html>Tempo bulamadım; şarkıyı eşit saniyelere bölerim ve boş tuşlara sırayla dizerim.</html>	<html>I couldn't find a tempo; I'll cut the song into equal seconds and put the pieces on empty keys in order.</html>
+1 ölçü (4 vuruş)	1 bar (4 beats)
+2 ölçü (8 vuruş)	2 bars (8 beats)
+Her tuşa ne kadar düşsün?	How long should each key get?
+Şarkının başından	From the start of the song
+Kaldığı yerden (%s)	From where it left off (%s)
+Her tuşa ışık animasyonu da koy	Put a light animation on every key too
+Otomatik çalmayı da yap (Otomatik çal ve Adım adım bu sırayla çalışsın)	Make the autoplay too (Autoplay and Step by step follow this order)
+Yaklaşık %d tuş kullanılacak (%d zincir kadar)	About %d keys will be used (about %d chains)
+Yaklaşık %d tuş gerekiyor ama %d boş tuş var; sığmayan kısım dışarıda kalır. Daha uzun parça seç.	About %d keys are needed but there are %d empty keys; what doesn't fit is left out. Choose longer pieces.
+Dağıt	Spread
+%d tuşa dağıttım.	Spread over %d keys.
+Çal → Otomatik çal ile dinleyebilirsin.	Listen with Play → Autoplay.
+Dağıtılamadı	Couldn't spread it
+Davul	Drums
+Bas	Bass
+Pluck	Pluck
+Efekt	Effects
+Gece (turuncu)	Night (orange)
+Neon (pembe-mor)	Neon (pink-purple)
+Okyanus (mavi)	Ocean (blue)
+Orman (yeşil)	Forest (green)
+Gün batımı (kızıl)	Sunset (red)
+Yüksek kontrast	High contrast
+Yükleniyor: %s	Loading: %s
+Yüklendi: %s	Loaded: %s
+Kaydedildi: %s	Saved: %s
+Zincir %d	Chain %d
+Lofi	Lo-fi
+Funk	Funk
+House	House
+Techno	Techno
+Reggaeton	Reggaeton
+Drum and bass	Drum and bass
+Trap hat kosusu	Trap hat rolls
+Disko	Disco
+Darbuka maksum	Darbuka maksum
+Karsilama 9-8	Karşılama 9/8
+Sadece kick	Kick only
+Sadece el cirpma	Clap only
+Rock	Rock
+Konga	Conga
+Bongo	Bongo
+Latin karisik	Latin mix
+Darbuka dolu	Full darbuka
+Tahta ve ucgen	Wood and triangle
+Kalp atisi	Heartbeat
+Lam sekizlik	Am eighths
+House bas	House bass
+808 kayan	808 slide
+Funk bas	Funk bass
+Lam-Fa-Do-Sol bas	Am-F-C-G bass
+Arp Lam	Arp Am
+Arp Lam-Fa-Do-Sol	Arp Am-F-C-G
+Zil melodisi	Bell melody
+Piyano house	Piano house
+Saz hicaz	Saz hijaz
+8-bit melodi	8-bit melody
+Muzik kutusu	Music box
+Lam-Fa-Do-Sol piyano	Am-F-C-G piano
+Lam-Fa-Do-Sol pad	Am-F-C-G pad
+Gitar tingirti	Guitar strum
+Rhodes	Rhodes
+Yaylilar Lam-Fa	Strings Am-F
+Yagmur	Rain
+Uzay ambiyansi	Space ambience
+Plak cizirtisi	Vinyl crackle
+Yukselis 4 olcu	Riser 4 bars
+El cirpma	Clap
+Hi-hat kapali	Hi-hat closed
+Hi-hat acik	Hi-hat open
+Tom yuksek	Tom high
+Tom alcak	Tom low
+Zil	Cymbal
+Ritim	Beat
+Ritim 140 trap	Beat 140 trap
+Sadece hi-hat	Hi-hat only
+Lam	Am
+Rem	Dm
+Mim	Em
+Yukselis	Riser
+Dusus	Drop
+La2	A2
+Do2	C2
+Re2	D2
+yatay	horizontal
+dikey	vertical

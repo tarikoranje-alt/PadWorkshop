@@ -1,0 +1,21 @@
+[Desktop Entry]
+Type=Application
+Name=Pad Workshop
+GenericName=Launchpad Song Studio
+GenericName[tr]=Launchpad Şarkı Stüdyosu
+GenericName[de]=Launchpad-Song-Studio
+GenericName[es]=Estudio de canciones para Launchpad
+GenericName[fr]=Studio de morceaux pour Launchpad
+GenericName[pt]=Estúdio de músicas para Launchpad
+Comment=Make and play light-and-sound songs on a Novation Launchpad or on screen
+Comment[tr]=Novation Launchpad'de ya da ekranda ışıklı, sesli şarkılar yap ve çal
+Comment[de]=Licht- und Sound-Songs auf einem Novation Launchpad oder am Bildschirm bauen und spielen
+Comment[es]=Crea y toca canciones de luz y sonido en un Novation Launchpad o en la pantalla
+Comment[fr]=Crée et joue des morceaux son et lumière sur un Novation Launchpad ou à l'écran
+Comment[pt]=Crie e toque músicas de luz e som num Novation Launchpad ou na tela
+Icon=@ID@
+Exec=pad-workshop
+Terminal=false
+Categories=AudioVideo;Audio;Music;
+Keywords=launchpad;workshop;atolyesi;atölyesi;midi;pad;sampler;unipack;music;beat;light;
+StartupWMClass=com-tarik-pad-App
